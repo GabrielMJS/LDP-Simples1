@@ -4,7 +4,7 @@
 **Curso:** Bacharelado em Ciência da Computação  
 **Disciplina:** Compiladores  
 **Professor:** Leonardo Pol  
-**Aluno:** [Seu Nome Completo]
+**Aluno:** Gabriel Madureira de Jesus Silva
 
 ---
 
